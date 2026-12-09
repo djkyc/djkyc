@@ -1,10 +1,4 @@
-# DJKYC ®
-
-Cloudflare · 邮件通知 · 导航工具
-
-EST. 2024 · 45 个公开仓库 · JavaScript
-
----
+<img src="assets/swiss-header.svg" alt="DJKYC — EST. 2024 · 45 REPOS" />
 
 | 01 / cf-nav | 02 / Multi Mail Notifier |
 | --- | --- |
